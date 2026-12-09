@@ -83,7 +83,7 @@ const projects = [
     {
         img: "./img/Screenshot 2026-12-09 004341.png",
         title: "Calculator App",
-        description: "An e-commerce website for a clothing brand",
+        description: "A Scientific Calculator",
         tech: ["HTML", "CSS", "JS"],
         demo: "https://scientific-calculator-js-zeta.vercel.app/",
         code: "https://github.com/Oljiml-n/Calculator-App",
