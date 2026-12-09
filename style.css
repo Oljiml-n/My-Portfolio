@@ -6,6 +6,7 @@
 
 body {
     background-color: hsl(240 10% 86%);
+    color: #000;
 }
 
 #calculator {
