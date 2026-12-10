@@ -43,9 +43,9 @@ const projects = [
         title: "LodeStar Logistics",
         description: "A concept project with fictional branding, based on a website I built for a real logistics company.",
         tech: ["HTML", "CSS", "JavaScript"],
-        demo: "#",
-        code: "#",
-        status: "building"
+        demo: "https://lodestar-logistics.vercel.app/index.html",
+        code: "https://github.com/Oljiml-n/Lodestar-Logistics",
+        status: "working"
     },
     {
         img: "./img/Screenshot 2026-12-09 001234.png",
@@ -58,7 +58,7 @@ const projects = [
     },
     {
         title: "Everyday Bets",
-        description: "A movie streaming web app",
+        description: "A sports betting website",
         tech: ["Javascript", "API", "Database"],
         demo: "#",
         code: "#",
